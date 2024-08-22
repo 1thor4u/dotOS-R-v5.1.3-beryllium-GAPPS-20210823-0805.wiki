@@ -1,0 +1,1 @@
+Welcome to the dotOS-R-v5.1.3-beryllium-GAPPS-20210823-0805 wiki! I have yet to install on any Android devices to see how this preforms 🤔 someday I guess. If anybody has tested this let me know your thoughts ☺️
